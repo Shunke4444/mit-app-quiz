@@ -1,0 +1,4 @@
+node_modules
+dist
+*.local
+mobile-start.png
